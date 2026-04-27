@@ -1,0 +1,31 @@
+# 虚拟环境
+venv/
+.venv/
+.venv_local/
+
+# 数据库
+*.sqlite3
+
+# Python缓存
+__pycache__/
+*.pyc
+
+# 模型文件
+*.pt
+*.pth
+
+# 环境变量
+.env
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# 日志和训练结果
+logs/
+runs/
+gnn_checkpoints/
+lightning_logs/
+
+# 其他
+*.log
